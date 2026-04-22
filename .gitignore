@@ -1,0 +1,19 @@
+.DS_Store
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter local state
+.ipynb_checkpoints/
+
+# Local virtual environments
+RMichael-Assignment-2-Env/
+.venv/
+venv/
+env/
+
+# Local editor/system files
+.vscode/
+.idea/

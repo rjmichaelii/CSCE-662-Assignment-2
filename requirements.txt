@@ -1,0 +1,5 @@
+# The analysis code uses only the Python standard library.
+# These packages are for opening and running the notebooks interactively.
+jupyterlab>=4.0
+notebook>=7.0
+ipykernel>=6.0
